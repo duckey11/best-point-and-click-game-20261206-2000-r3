@@ -16,7 +16,7 @@ function freshState() {
     muted: false,
     inventory: [], // item ids in pick-up order
     speaker: 'Anselm',
-    dialogue: 'The old clock stopped at 11:58, and the town festival starts at midnight.',
+    dialogue: 'The old clock stopped at 11:58, two minutes to midnight, and only Pip's song can wake the town bells for the festival.',
   };
 }
 
