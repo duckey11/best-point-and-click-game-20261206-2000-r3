@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockmaker's Last Cuckoo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div id="title">The Clockmaker's Last Cuckoo</div>
+    <div id="clockReadout">Clock: 11:58</div>
+    <div id="topButtons">
+      <button id="btnNotes" type="button">Anselm's Notes</button>
+      <button id="btnHint" type="button">Hint</button>
+      <button id="btnMute" type="button">Sound: On</button>
+      <button id="btnRestart" type="button">Restart</button>
+    </div>
+  </header>
+  <div id="canvasWrap">
+    <canvas id="gameCanvas" width="1280" height="600"></canvas>
+    <div id="notesPanel" hidden>
+      <h2>Anselm's notebook</h2>
+      <ul id="notesList"></ul>
+      <button id="btnCloseNotes" type="button">Close</button>
+    </div>
+    <div id="endingPanel" hidden>
+      <h2>The clock is free. Midnight waits. What does Anselm do?</h2>
+      <div id="endingButtons">
+        <button id="endMidnight" type="button">Ring in midnight</button>
+        <button id="endThirteen" type="button">Strike thirteen</button>
+        <button id="endRest" type="button">Let it rest</button>
+      </div>
+    </div>
+  </div>
+  <div id="dialogBar">
+    <div id="dialogName">Anselm</div>
+    <div id="dialogText">The old clock stopped at 11:58, and the town festival starts at midnight.</div>
+  </div>
+  <div id="inventoryBar">
+    <span id="inventoryLabel">Pocket</span>
+    <div id="inventory"></div>
+    <span id="inventoryHint">Click an item, then click where to use it.</span>
+  </div>
+  <div id="startOverlay">
+    <h1>The Clockmaker's Last Cuckoo</h1>
+    <p>A point and click tale of one stopped clock, one voiceless cuckoo,<br>and one festival that starts at midnight.</p>
+    <button id="btnStart" type="button">Click to begin</button>
+    <p class="small">Click things to look at them. Click an item in your pocket, then click where to use it.</p>
+  </div>
+</div>
+<script src="src/state.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/scene.js"></script>
+<script src="src/hotspots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
